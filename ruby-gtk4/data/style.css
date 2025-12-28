@@ -1,0 +1,99 @@
+/* style.css
+ *
+ * Copyright 2025 Flavio de Vasconcellos Correa
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+/* Market closed style - striped background */
+.market-closed {
+  background: repeating-linear-gradient(
+    45deg,
+    rgba(75, 85, 99, 0.2),
+    rgba(75, 85, 99, 0.3) 12px,
+    rgba(75, 85, 99, 0.4) 12px,
+    rgba(75, 85, 99, 0.4) 24px
+  );
+}
+
+/* Remove button - hidden by default, shown when enabled */
+.remove-button {
+  opacity: 0;
+  margin-left: 0;
+  margin-right: -40px;
+  transition: all 200ms ease;
+}
+
+.remove-button.enabled {
+  opacity: 1;
+  margin-right: 0;
+}
+
+/* Stock row styles */
+.stock-row {
+  transition: background-color 150ms ease;
+}
+
+.stock-row:hover {
+  background-color: alpha(@accent_bg_color, 0.1);
+}
+
+/* Price labels */
+.numeric {
+  font-feature-settings: "tnum";
+  font-variant-numeric: tabular-nums;
+}
+
+/* Success/error colors for price changes */
+.success {
+  color: @success_color;
+}
+
+.error {
+  color: @error_color;
+}
+
+/* Heatmap styles */
+.heatmap-container {
+  background-color: @window_bg_color;
+  border-radius: 6px;
+}
+
+/* Alert status badges */
+.alert-active {
+  background-color: @success_bg_color;
+  color: @success_fg_color;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.alert-triggered {
+  background-color: @warning_bg_color;
+  color: @warning_fg_color;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.alert-disabled {
+  background-color: alpha(@window_fg_color, 0.1);
+  color: alpha(@window_fg_color, 0.5);
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+/* Category sidebar */
+.navigation-sidebar row {
+  padding: 8px 12px;
+}
+
+.navigation-sidebar row:selected {
+  background-color: alpha(@accent_bg_color, 0.15);
+}
+
+/* Empty state styling */
+.empty-state {
+  padding: 48px;
+}
+
+.empty-state .icon {
+  opacity: 0.5;
+}

@@ -1,0 +1,31 @@
+# Gemfile
+#
+# Copyright 2025 Flavio de Vasconcellos Correa
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+source 'https://rubygems.org'
+
+ruby '>= 3.1.0'
+
+# GTK4 bindings
+gem 'gtk4', '~> 4.2'
+
+# Libadwaita bindings
+gem 'adwaita', '~> 1.5'
+
+# HTTP client for Yahoo Finance API
+gem 'faraday', '~> 2.7'
+gem 'faraday-retry', '~> 2.2'
+
+# JSON parsing
+gem 'json', '~> 2.7'
+
+# Thread pool for concurrent requests
+gem 'concurrent-ruby', '~> 1.2'
+
+# UUID generation
+gem 'securerandom'
+
+group :development do
+  gem 'rubocop', '~> 1.60', require: false
+end
